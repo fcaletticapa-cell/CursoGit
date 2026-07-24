@@ -2,6 +2,11 @@
 
 Bienvenido al Atlas estructural del sistema COBOL.
 
+## modificado part probar git
+aksfj asjfa sofj asojf {aspojf a{sof a{sf´{pasfa sfsf a saf
+}}}}
+
+
 ## Secciones del Atlas
 - [[Atlas/Fuentes/inx_Fuentes.md|Fuentes]]
 - [[Atlas/Copylib/inx_Copylib.md|Copylib]]
