@@ -11,6 +11,7 @@ ruta_origen: Workspace/Fuentes/AUDITOR.CPY
 estado: Activa
 ---
 
+
 # AUDITOR.CPY
 
 ## Proposito

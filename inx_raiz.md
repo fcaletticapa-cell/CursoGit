@@ -11,3 +11,4 @@ Bienvenido al Atlas estructural del sistema COBOL.
 - [[Atlas/Pendientes/inx_Pendientes.md|Pendientes]]
 
 #IndiceEntidad
+
